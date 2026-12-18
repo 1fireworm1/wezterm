@@ -7,6 +7,8 @@ keyboard control, whereas quick select mode is used to quickly select and
 copy commonly used patterns. The [colors](config/appearance.md#defining-your-own-colors)
 of the highlighted/selected text can be configured.
 
+For mouse selection and pasting, see [Clipboard](clipboard.md).
+
 The `ActivateCopyMode` key assignment is used to enter copy mode; it is
 bound to `CTRL-SHIFT-X` by default.
 
